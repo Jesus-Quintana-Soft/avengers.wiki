@@ -3,5 +3,5 @@
 Hola mundo...
 
 ### Contacto
-Para mayor informacion click aqui
+[Para mayor informacion click aqui](contacto)
 
